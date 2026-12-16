@@ -6,10 +6,12 @@ This tap installs **Robin for macOS**, a native app built from [massan71/robin](
 ## Install
 
 ```bash
-brew install --cask massan71/robin/robin
+brew tap massan71/robin
+brew trust --cask massan71/robin/robin
+brew install --cask robin
 ```
 
-This also installs `tor` and `uv`, which the app needs. Requires Apple silicon and macOS 14 or later.
+Homebrew only loads casks from taps outside its own after you trust them; `brew trust --cask` trusts just this one cask. This also installs `tor` and `uv`, which the app needs. Requires Apple silicon and macOS 14 or later.
 
 The app is ad-hoc signed and not notarized, so macOS blocks the first launch: open **System Settings → Privacy & Security** and click **Open Anyway** next to Robin. The first launch then sets up a Python environment (a few minutes, once).
 
