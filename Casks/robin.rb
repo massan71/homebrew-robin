@@ -1,6 +1,6 @@
 cask "robin" do
-  version "1.0.0"
-  sha256 "6bf3a391ce52a721f6893eca54b56f91bd53e8402b99eb2c2f9b91929f769a59"
+  version "1.1.0"
+  sha256 "fd01d6e90b79f198c161037d6f27419861ee423e634c3389ba4eee7e1fae6688"
 
   url "https://github.com/massan71/robin/releases/download/robin-mac-v#{version}/Robin-#{version}-arm64.zip"
   name "Robin"
